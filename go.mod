@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/google/uuid v1.6.0
 	github.com/lestrrat-go/jwx/v2 v2.1.7
-	golang.org/x/oauth2 v0.34.0
+	golang.org/x/oauth2 v0.38.0
 )
 
 require (
